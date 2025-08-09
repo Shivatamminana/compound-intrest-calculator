@@ -1,0 +1,15 @@
+[package]
+name = "ci_calculator"
+version = "1.0.0"
+authors = []
+
+[addresses]
+SendMessage="0x0e03b094c20f3b6d3db3e6a074975e8789a442cabc8bc0c6ea72edb7adbb07c6"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
