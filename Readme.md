@@ -71,4 +71,5 @@ Our vision is to democratize financial planning and investment calculations by p
 
 ## Contract Details
 0x203a7f541b053c71485ba0330447fc274504eedb83608bda550352b967d36393
-![   ](image-1.png)
+
+<img width="1915" height="989" alt="image" src="https://github.com/user-attachments/assets/96ba9fe7-a9d1-4896-9179-e7d01bd0e20f" />
